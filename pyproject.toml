@@ -1,0 +1,11 @@
+[project]
+name = "marianne-coding"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "playwright>=1.56.0",
+    "scrapy>=2.13.4",
+    "scrapy-playwright>=0.0.44",
+]
